@@ -1,6 +1,6 @@
-# S.G. Hamilton Law
+# S.G.HAMILTONLAW INTERNATIONAL
 
-Website for S.G. Hamilton Law, a Jamaican law firm led by Attorney‑at‑Law Shadecia Gayle Hamilton, based in Hanover, Jamaica.
+Website for S.G.HAMILTONLAW INTERNATIONAL, a Jamaican law firm led by Attorney‑at‑Law Shadecia Gayle Hamilton, based in Hanover, Jamaica.
 
 ## Key Technologies
 

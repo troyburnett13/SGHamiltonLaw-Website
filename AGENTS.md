@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Single-page law firm website for S.G. Hamilton Law (Hanover, Jamaica). Built as a TanStack Start app with all content in a single route component.
+Single-page law firm website for S.G.HAMILTONLAW INTERNATIONAL (Hanover, Jamaica). Built as a TanStack Start app with all content in a single route component.
 
 ## Architecture
 

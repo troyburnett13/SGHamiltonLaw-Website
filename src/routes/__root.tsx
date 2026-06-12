@@ -5,9 +5,9 @@ import '../styles.css'
 
 const SITE_URL = 'https://sghamiltonlawfirm.com'
 const SITE_TITLE =
-  'S.G. Hamilton Law — Lawyer in Hanover & Montego Bay, Jamaica | Law Firm'
+  'S.G.HAMILTONLAW INTERNATIONAL — Lawyer in Hanover & Montego Bay, Jamaica | Law Firm'
 const SITE_DESCRIPTION =
-  'S.G. Hamilton Law is a trusted Jamaican law firm led by Attorney-at-Law Shadecia Gayle Hamilton. Serving Montego Bay, Hanover, Green Island, Savanna-la-Mar, and Lucea with expertise in divorce, probate litigation, land matters, and court appearances.'
+  'S.G.HAMILTONLAW INTERNATIONAL is a trusted Jamaican law firm led by Attorney-at-Law Shadecia Gayle Hamilton. Serving Montego Bay, Hanover, Green Island, Savanna-la-Mar, and Lucea with expertise in divorce, probate litigation, land matters, and court appearances.'
 const SITE_IMAGE = `${SITE_URL}/lawyer.png`
 
 // Local-business structured data so search engines surface the firm for
@@ -17,7 +17,7 @@ const STRUCTURED_DATA = {
   '@context': 'https://schema.org',
   '@type': 'LegalService',
   '@id': `${SITE_URL}/#organization`,
-  name: 'S.G. Hamilton Law',
+  name: 'S.G.HAMILTONLAW INTERNATIONAL',
   description: SITE_DESCRIPTION,
   url: SITE_URL,
   image: SITE_IMAGE,

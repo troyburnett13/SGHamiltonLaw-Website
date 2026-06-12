@@ -135,7 +135,7 @@ function SGHamiltonLaw() {
       <nav className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`}>
         <div className="nav-inner">
           <button className="logo-btn" onClick={() => scrollTo('home')}>
-            <img src="/logo.png" alt="S.G. Hamilton Law" className="logo-img" />
+            <img src="/logo.png" alt="S.G.HAMILTONLAW INTERNATIONAL" className="logo-img" />
           </button>
 
           <div className="nav-links">
@@ -173,8 +173,7 @@ function SGHamiltonLaw() {
         <div className="hero-content">
           <div className="hero-badge">Trusted Legal Representation in Hanover</div>
           <h1 className="hero-title">
-            S.G. Hamilton<br />
-            <span className="hero-accent">Law</span>
+            S.G. HAMILTON LAW <span className="hero-accent">INTERNATIONAL</span>
           </h1>
           <p className="hero-sub">
             Led by Attorney‑at‑Law <strong>Shadecia Gayle Hamilton</strong>, we are a trusted
@@ -204,6 +203,29 @@ function SGHamiltonLaw() {
                 <div className="stat-label">{s.label}</div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── COMMITMENT ── */}
+      <section id="commitment" className="commit-section">
+        <div className="section-inner">
+          <p className="section-eyebrow center">Our Commitment</p>
+          <div className="commit-grid">
+            <div className="commit-text">
+              <h2 className="section-title">We take our clients seriously</h2>
+              <p className="section-body">
+                Decisions about you are made with the best legal advice making our representation
+                to you solid, sound and true. We provide thoughtful counsel, thorough preparation,
+                and clear communication so you feel confident every step of the way.
+              </p>
+            </div>
+
+            <div className="commit-images">
+              <img src="/images/commit-1.svg" alt="Client meeting" />
+              <img src="/images/commit-2.svg" alt="Legal documents" />
+              <img src="/images/commit-3.svg" alt="Trusted counsel" />
+            </div>
           </div>
         </div>
       </section>
@@ -510,7 +532,7 @@ function SGHamiltonLaw() {
         <div className="footer-inner">
           <div className="footer-brand">
             <div className="footer-logo">
-              <img src="/logo.png" alt="S.G. Hamilton Law" className="logo-img footer-logo-img" />
+              <img src="/logo.png" alt="S.G.HAMILTONLAW INTERNATIONAL" className="logo-img footer-logo-img" />
             </div>
             <p className="footer-tagline">
               A trusted law firm in Hanover, Jamaica, serving Montego Bay, Green Island,
@@ -557,7 +579,7 @@ function SGHamiltonLaw() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>© 2026 S.G. Hamilton Law. All Rights Reserved.</p>
+          <p>© 2026 S.G.HAMILTONLAW INTERNATIONAL. All Rights Reserved.</p>
         </div>
       </footer>
     </div>

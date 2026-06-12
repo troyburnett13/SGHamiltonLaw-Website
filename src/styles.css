@@ -128,6 +128,14 @@ body {
   letter-spacing: -0.02em;
 }
 .hero-accent { color: var(--gold); }
+/* Make the accent smaller and vertically aligned when used in the hero title */
+.hero-title .hero-accent {
+  font-size: 0.45em;
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  letter-spacing: 0.02em;
+}
 .hero-sub {
   font-size: 1.15rem; color: rgba(255,255,255,0.8); max-width: 650px; margin: 0 auto 2.5rem;
   line-height: 1.75;
@@ -162,6 +170,18 @@ body {
   border-radius: 12px; padding: 1.25rem 0.75rem; text-align: center;
   opacity: 0; transform: translateY(20px);
   transition: opacity 0.6s, transform 0.6s;
+}
+
+/* ── COMMITMENT SECTION ── */
+.commit-section { padding: 4rem 0; background: var(--cream); }
+.commit-grid { display: grid; grid-template-columns: 1fr 380px; gap: 2rem; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+.commit-text .section-title { margin-bottom: 0.5rem; }
+.commit-images { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.commit-images img { width: 120px; height: auto; border-radius: 8px; box-shadow: var(--shadow); background: var(--navy); }
+
+@media (max-width: 880px) {
+  .commit-grid { grid-template-columns: 1fr; }
+  .commit-images { justify-content: flex-start; }
 }
 .stat-visible { opacity: 1; transform: translateY(0); }
 .stat-card:nth-child(2) { transition-delay: 0.1s; }
