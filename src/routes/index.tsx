@@ -536,7 +536,9 @@ function SGHamiltonLaw() {
             </div>
             <p className="footer-tagline">
               A trusted law firm in Hanover, Jamaica, serving Montego Bay, Green Island,
-              Savanna‑la‑Mar, and Lucea.<br />
+              Savanna‑la‑Mar, and Lucea for walk‑in clients.<br />
+              We also serve clients across the counties of Middlesex and Surrey, as well as
+              international clients, via Zoom, Google Meet, and other virtual meetings.<br />
               Committed to integrity, advocacy, and results.
             </p>
           </div>
