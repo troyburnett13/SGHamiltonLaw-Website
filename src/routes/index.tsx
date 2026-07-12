@@ -171,16 +171,16 @@ function SGHamiltonLaw() {
       <section id="home" className="hero">
         <div className="hero-overlay" />
         <div className="hero-content">
-          <div className="hero-badge">Trusted Legal Representation in Hanover</div>
+          <div className="hero-badge">Trusted Legal Representation in Montego Bay</div>
           <h1 className="hero-title">
             S.G. HAMILTON LAW <span className="hero-accent">INTERNATIONAL</span>
           </h1>
           <p className="hero-sub">
             Led by Attorney‑at‑Law <strong>Shadecia Gayle Hamilton</strong>, we are a trusted
             Jamaican law firm providing dedicated legal services in divorce, probate litigation,
-            land matters, and court appearances. Based in Hanover and proudly serving clients across
-            Montego Bay, Green Island, Savanna‑la‑Mar, and Lucea — committed to guiding clients with
-            professionalism and care.
+            land matters, and court appearances. Based in Montego Bay, St. James, and proudly serving
+            clients across Montego Bay, Trelawny, and all of Jamaica — committed to guiding clients
+            with professionalism and care.
           </p>
           <div className="hero-actions">
             <button className="btn-primary" onClick={() => scrollTo('contact')}>
@@ -195,7 +195,7 @@ function SGHamiltonLaw() {
             {[
               { val: '4+', label: 'Practice Areas' },
               { val: '100%', label: 'Client Dedication' },
-              { val: 'Hanover', label: 'Based in Jamaica' },
+              { val: 'Montego Bay', label: 'Based in Jamaica' },
               { val: '✓', label: 'Proven Track Record' },
             ].map((s) => (
               <div key={s.label} className={`stat-card ${statsVisible ? 'stat-visible' : ''}`}>
@@ -241,7 +241,7 @@ function SGHamiltonLaw() {
                   alt="Attorney Shadecia Gayle Hamilton"
                   className="lawyer-photo"
                 />
-                <div className="img-badge">Est. Hanover, JA</div>
+                <div className="img-badge">Est. Montego Bay, JA</div>
               </div>
             </div>
             <div className="about-text-col">
@@ -285,7 +285,7 @@ function SGHamiltonLaw() {
           <p className="section-body center max-prose">
             We provide focused, knowledgeable representation across key areas of Jamaican law,
             ensuring your rights and interests are protected. Our firm serves clients throughout
-            western Jamaica — including Montego Bay, Hanover, Green Island, Savanna‑la‑Mar, and Lucea.
+            western Jamaica — including Montego Bay, St. James, Trelawny, and beyond.
           </p>
 
           <div className="services-grid">
@@ -343,13 +343,13 @@ function SGHamiltonLaw() {
                     className="map-link"
                     onClick={() =>
                       window.open(
-                        'https://www.google.com/maps/search/?api=1&query=Total+Energies+Gas+Station+Green+Island+Hanover+Jamaica',
+                        'https://www.google.com/maps/search/?api=1&query=Baywest+Shopping+Centre+Montego+Bay+St+James+Jamaica',
                         '_blank'
                       )
                     }
                   >
-                    Suite #4, Total Energies Gas Station,<br />
-                    Green Island P.O., Hanover
+                    Shop 214, Baywest Shopping Centre,<br />
+                    Montego Bay, St. James
                     <span className="map-tag">🗺 View on Google Maps</span>
                   </button>
                 </div>
@@ -535,8 +535,8 @@ function SGHamiltonLaw() {
               <img src="/logo.png" alt="S.G.HAMILTONLAW INTERNATIONAL" className="logo-img footer-logo-img" />
             </div>
             <p className="footer-tagline">
-              A trusted law firm in Hanover, Jamaica, serving Montego Bay, Green Island,
-              Savanna‑la‑Mar, and Lucea.<br />
+              A trusted law firm in Montego Bay, St. James, Jamaica, serving Montego Bay,
+              Trelawny, and clients across Jamaica.<br />
               Committed to integrity, advocacy, and results.
             </p>
           </div>
@@ -565,12 +565,12 @@ function SGHamiltonLaw() {
               className="footer-link"
               onClick={() =>
                 window.open(
-                  'https://www.google.com/maps/search/?api=1&query=Total+Energies+Gas+Station+Green+Island+Hanover+Jamaica',
+                  'https://www.google.com/maps/search/?api=1&query=Baywest+Shopping+Centre+Montego+Bay+St+James+Jamaica',
                   '_blank'
                 )
               }
             >
-              📍 Suite #4, Total Energies,<br />Green Island P.O., Hanover
+              📍 Shop 214, Baywest Shopping Centre,<br />Montego Bay, St. James
             </button>
             <a href="mailto:sghamilton@sghamiltonlaw.com" className="footer-link block">
               ✉ sghamilton@sghamiltonlaw.com

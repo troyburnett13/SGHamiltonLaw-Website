@@ -5,9 +5,9 @@ import '../styles.css'
 
 const SITE_URL = 'https://sghamiltonlawfirm.com'
 const SITE_TITLE =
-  'S.G.HAMILTONLAW INTERNATIONAL — Lawyer in Hanover & Montego Bay, Jamaica | Law Firm'
+  'S.G.HAMILTONLAW INTERNATIONAL — Lawyer in Montego Bay, St. James, Jamaica | Law Firm'
 const SITE_DESCRIPTION =
-  'S.G.HAMILTONLAW INTERNATIONAL is a trusted Jamaican law firm led by Attorney-at-Law Shadecia Gayle Hamilton. Serving Montego Bay, Hanover, Green Island, Savanna-la-Mar, and Lucea with expertise in divorce, probate litigation, land matters, and court appearances.'
+  'S.G.HAMILTONLAW INTERNATIONAL is a trusted Jamaican law firm led by Attorney-at-Law Shadecia Gayle Hamilton. Based at Shop 214, Baywest Shopping Centre, Montego Bay, St. James — serving Montego Bay, Trelawny, and clients across Jamaica with expertise in divorce, probate litigation, land matters, and court appearances.'
 const SITE_IMAGE = `${SITE_URL}/lawyer.png`
 
 // Local-business structured data so search engines surface the firm for
@@ -32,23 +32,21 @@ const STRUCTURED_DATA = {
   },
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Suite #4, Total Energies Gas Station',
-    addressLocality: 'Green Island',
-    addressRegion: 'Hanover',
+    streetAddress: 'Shop 214, Baywest Shopping Centre',
+    addressLocality: 'Montego Bay',
+    addressRegion: 'St. James',
     addressCountry: 'JM',
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 18.401,
-    longitude: -78.276,
+    latitude: 18.4709,
+    longitude: -77.921,
   },
   areaServed: [
     { '@type': 'Country', name: 'Jamaica' },
     { '@type': 'City', name: 'Montego Bay' },
-    { '@type': 'AdministrativeArea', name: 'Hanover' },
-    { '@type': 'City', name: 'Green Island' },
-    { '@type': 'City', name: 'Savanna-la-Mar' },
-    { '@type': 'City', name: 'Lucea' },
+    { '@type': 'AdministrativeArea', name: 'St. James' },
+    { '@type': 'AdministrativeArea', name: 'Trelawny' },
   ],
   knowsAbout: [
     'Divorce',
@@ -87,7 +85,7 @@ export const Route = createRootRoute({
       {
         name: 'keywords',
         content:
-          'lawyer in Jamaica, law firms in Jamaica, attorney Jamaica, lawyer Montego Bay, lawyer Hanover, lawyer Green Island, lawyer Savanna-la-Mar, lawyer Lucea, divorce lawyer Jamaica, probate litigation Jamaica, land matters lawyer Jamaica, attorney-at-law Hanover',
+          'lawyer in Montego Bay, law firms in Montego Bay, attorney Montego Bay, lawyer St. James Jamaica, lawyer Trelawny, lawyer in Jamaica, law firms in Jamaica, attorney Jamaica, divorce lawyer Montego Bay, probate litigation Jamaica, land matters lawyer Jamaica, attorney-at-law Montego Bay, Baywest Shopping Centre lawyer',
       },
       {
         name: 'robots',
@@ -98,10 +96,10 @@ export const Route = createRootRoute({
         content: 'S.G. Hamilton Law',
       },
       // Geo targeting for local search
-      { name: 'geo.region', content: 'JM-09' },
-      { name: 'geo.placename', content: 'Green Island, Hanover, Jamaica' },
-      { name: 'geo.position', content: '18.401;-78.276' },
-      { name: 'ICBM', content: '18.401, -78.276' },
+      { name: 'geo.region', content: 'JM-08' },
+      { name: 'geo.placename', content: 'Montego Bay, St. James, Jamaica' },
+      { name: 'geo.position', content: '18.4709;-77.921' },
+      { name: 'ICBM', content: '18.4709, -77.921' },
       // Open Graph
       { property: 'og:type', content: 'website' },
       { property: 'og:site_name', content: 'S.G. Hamilton Law' },
